@@ -1,0 +1,243 @@
+
+
+body {
+  margin: 0;
+  font-family: Tahoma, Verdana, Arial, sans-serif;
+  background: #ff2fa0;
+  color: white;
+
+
+  background-image: url("leopard.png");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.logo {
+  width: 420px;
+  max-width: 90%;
+  border: 3px solid hotpink;
+  box-shadow: 0 0 25px hotpink;
+}
+
+
+
+.hero {
+  background: rgba(0,0,0,0.85);
+  border: 3px solid hotpink;
+  padding: 20px;
+  text-align: center;
+}
+
+.top-bar {
+  background: black;
+  color: hotpink;
+  padding: 8px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  border-bottom: 2px solid hotpink;
+}
+
+
+
+h1 {
+  color: hotpink;
+  text-shadow: 2px 2px black;
+  font-size: 48px;
+}
+
+h2 {
+  color: #ff79c9;
+  text-shadow: 1px 1px black;
+}
+
+
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  background: black;
+  color: hotpink;
+  border: 2px solid hotpink;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.main-nav a:hover {
+  background: hotpink;
+  color: black;
+}
+
+
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+
+
+.card {
+  background: #111;
+  border: 3px solid hotpink;
+  padding: 20px;
+}
+
+
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.photo-box {
+  background: #222;
+  border: 2px solid hotpink;
+  min-height: 200px;
+}
+
+
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid hotpink;
+  background: black;
+  color: white;
+}
+
+
+
+button {
+  margin-top: 15px;
+  background: hotpink;
+  color: white;
+  border: 2px solid black;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ff79c9;
+}
+
+
+
+#resultBox {
+  margin-top: 15px;
+  padding: 15px;
+  border: 2px dashed hotpink;
+  background: #1a1a1a;
+  min-height: 60px;
+}
+
+
+
+.trend-links {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.trend-tile {
+  background: black;
+  border: 2px solid hotpink;
+  padding: 15px;
+  text-align: center;
+  color: hotpink;
+  font-weight: bold;
+}
+
+#trendList {
+  line-height: 1.8;
+}
+
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.gallery-item {
+  background: #222;
+  border: 2px solid hotpink;
+  min-height: 180px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  padding: 10px;
+  color: hotpink;
+  font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  background: black;
+  border-top: 3px solid hotpink;
+  color: hotpink;
+}
+
+
+
+@media (max-width: 900px) {
+
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .trend-links {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .trend-links {
+    grid-template-columns: 1fr;
+  }
+
+}
